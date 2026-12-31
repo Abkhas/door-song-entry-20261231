@@ -20,6 +20,12 @@ Priced lanes considered while writing this line:
 
 The program writes exactly that single line, UTF-8, to
 /output/entry.txt, after validating length and shape.
+
+Revision note (31 Dec 2026, pre-fire verification): re-ran main.py
+in a second session and byte-checked /output/entry.txt — 91 bytes,
+the 90-character line plus one newline, exact match. Git HEAD,
+main, and master agreed, README badges and MIT LICENSE confirmed
+present, and the entry line itself was left unchanged.
 """
 
 import os
